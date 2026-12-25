@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Properties Example</title>
+
+<style>
+
+body{
+    font-family: Arial;
+}
+
+.box{
+    width: 300px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid blue;
+    box-sizing: border-box;
+}
+
+input{
+    accent-color: red;
+}
+
+.shadow{
+    width:200px;
+    padding:20px;
+    box-shadow: 10px 10px 10px gray;
+}
+
+.outline{
+    margin:20px;
+    border:2px solid black;
+    outline:5px dotted red;
+}
+
+.overflow{
+    width:200px;
+    height:50px;
+    overflow:auto;
+}
+
+
+.hide{
+    visibility:hidden;
+}
+
+
+.one{
+    position:absolute;
+    z-index:1;
+    background:red;
+    width:100px;
+    height:100px;
+}
+
+.two{
+    position:absolute;
+    z-index:2;
+    background:blue;
+    width:100px;
+    height:100px;
+}
+
+
+.zoom{
+    zoom:150%;
+}
+
+
+.break{
+    width:100px;
+    word-break:break-all;
+}
+
+
+.select{
+    user-select:none;
+}
+
+
+/* k. Transition */
+.transition{
+    width:100px;
+    height:100px;
+    background:green;
+    transition:2s;
+}
+
+.transition:hover{
+    width:200px;
+}
+
+
+/* l. Transform */
+.transform{
+    width:100px;
+    height:100px;
+    background:orange;
+    transform:rotate(30deg);
+}
+
+
+/* m. Scroll */
+.scroll{
+    width:200px;
+    height:80px;
+    overflow:scroll;
+}
+
+
+/* n. Paint Order */
+.paint{
+    position:relative;
+    z-index:5;
+}
+
+
+/* o. Transfer (Translate) */
+.transfer{
+    width:100px;
+    height:100px;
+    background:pink;
+    transform:translate(50px,20px);
+}
+
+
+/* p. Transform */
+.transform2{
+    width:100px;
+    height:100px;
+    background:purple;
+    transform:scale(1.5);
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<h2>a. Box Sizing</h2>
+<div class="box">Box sizing example</div>
+
+
+<h2>b. Accent Color</h2>
+<input type="checkbox" checked>
+
+
+<h2>c. Box Shadow</h2>
+<div class="shadow">Shadow Box</div>
+
+
+<h2>d. Outline</h2>
+<div class="outline">Outline Example</div>
+
+
+<h2>e. Overflow</h2>
+<div class="overflow">
+This is overflow property example with extra text.
+</div>
+
+
+<h2>f. Visibility</h2>
+<p class="hide">Hidden Text</p>
+
+
+<h2>g. Z-index</h2>
+<div class="one"></div>
+<div class="two"></div>
+
+
+<h2>h. Zoom</h2>
+<p class="zoom">Zoom Text</p>
+
+
+<h2>i. Word Break</h2>
+<p class="break">
+abcdefghijklmnopqrstuv
+</p>
+
+
+<h2>j. User Select</h2>
+<p class="select">
+You cannot select this text.
+</p>
+
+
+<h2>k. Transition</h2>
+<div class="transition"></div>
+
+
+<h2>l. Transform</h2>
+<div class="transform"></div>
+
+
+<h2>m. Scroll</h2>
+<div class="scroll">
+This is scroll example. Add more content to see scrolling effect.
+</div>
+
+
+<h2>n. Paint Order</h2>
+<div class="paint">
+Paint order example
+</div>
+
+
+<h2>o. Transfer</h2>
+<div class="transfer"></div>
+
+
+<h2>p. Transform</h2>
+<div class="transform2"></div>
+
+
+</body>
+</html>
