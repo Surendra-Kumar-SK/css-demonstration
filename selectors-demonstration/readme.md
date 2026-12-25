@@ -45,5 +45,4 @@ CSS selectors are patterns used to select and apply styles to specific elements 
 ## How to Run
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com
-
+   git clone https://github.com/Surendra-Kumar-SK/css-demonstration.git
