@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Background and Border Properties</title>
+
+    <style>
+        body{
+            background-color: lightblue;
+            background-image: url("bg.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+            background-attachment: fixed;
+        }
+
+        h1{
+            text-align: center;
+            background-color: yellow;
+            border: 5px solid red;
+            border-radius: 15px;
+            padding: 10px;
+        }
+
+        .box1{
+            background-color: white;
+            border: 4px solid black;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .box2{
+            background-color: lightgreen;
+            border: 4px dashed blue;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .box3{
+            background-color: pink;
+            border: 4px dotted purple;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .box4{
+            background-color: orange;
+            border: 6px double brown;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .box5{
+            background: linear-gradient(to right, red, yellow);
+            border-top: 5px solid black;
+            border-right: 5px dashed blue;
+            border-bottom: 5px dotted green;
+            border-left: 10px double purple;
+            padding: 15px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Background and Border Properties</h1>
+
+    <div class="box1">Solid Border</div>
+
+    <div class="box2">Dashed Border</div>
+
+    <div class="box3">Dotted Border</div>
+
+    <div class="box4">Double Border</div>
+
+    <div class="box5">Different Borders on Each Side</div>
+
+</body>
+</html>
