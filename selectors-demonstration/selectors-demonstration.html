@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Selectors Demo</title>
+
+    <style>
+        /* Universal Selector */
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Element Selector */
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .redText {
+            color: red;
+            font-size: 20px;
+            font-style: italic;
+        }
+
+        /* ID Selector */
+        #special {
+            color: green;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Group Selector */
+        h2,
+        h3 {
+            color: purple;
+            background-color: lightyellow;
+        }
+
+        div>p {
+            background-color: aquamarine;
+            color: chocolate;
+            font-size: 20px;
+            font: italic;
+        }
+
+        div p {
+            background-color: black;
+            font-size: large;
+            color: blue;
+        }
+        h3+p{
+            background-color: red;
+            font-size: medium;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+
+        }
+       h4[class="flower"] {
+            background-color: chartreuse;
+            color: blueviolet;
+            font-size: 30px;
+            font-weight: bolder;
+        }
+        div::after{
+            font:unset;
+            content: "Hello sir";
+            background-color: darkolivegreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Selectors Demonstration</h1>
+
+    <p class="redText">
+        This paragraph uses Class Selector.
+    </p>
+
+    <p id="special">
+        This paragraph uses ID Selector.
+    </p>
+
+    <h2>Heading 2 using Group Selector</h2>
+
+    <h3>Heading 3 using Group Selector</h3>
+
+    <p>
+        This paragraph uses the default font from Universal Selector.
+    </p>
+    <div>
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut neque ducimus aperiam aliquam similique, fugit
+            fugiat harum atque quidem omnis minus autem esse ad odio eum maxime, commodi optio officiis!</p>
+    </div>
+    <p>Surendra</p>
+    <div>
+        <div>
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet blanditiis esse officia cumque,
+                    inventore iste numquam placeat earum quod voluptate cupiditate a? Quo velit a architecto maiores
+                    error sunt minima!</p>
+            </div>
+        </div>
+    </div>
+<h3>This is h3 tag for the Adjacent Sibling</h3>
+    <h4 class="flower">This is the Attribute Selector</h4>
+
+
+
+</body>
+
+</html>
