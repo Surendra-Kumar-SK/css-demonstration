@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Positioning and Layout Properties</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 10px;
+        }
+
+        h1{
+            text-align: center;
+        }
+
+        .static{
+            position: static;
+            border: 2px solid black;
+            padding: 10px;
+            margin: 10px;
+            background-color: lightgray;
+        }
+
+        .relative{
+            position: relative;
+            left: 30px;
+            border: 2px solid rgb(33, 177, 217);
+            padding: 10px;
+            margin: 10px;
+            background-color: rgb(249, 58, 192);
+        }
+
+        .container{
+            position: relative;
+            height: 150px;
+            border: 2px solid black;
+            margin: 10px;
+            color: red;
+            font-weight: bold;
+            text-decoration: underlines;
+        }
+
+        .absolute{
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background-color: yellow;
+            border: 2px solid red;
+            padding: 10px;
+        }
+
+        .fixed{
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background-color: orange;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        .sticky{
+            position: sticky;
+            top: 0;
+            background-color: green;
+            color: white;
+            padding: 10px;
+        }
+
+      
+        .left{
+            float: left;
+            width: 45%;
+            background-color: lightpink;
+            padding: 10px;
+        }
+
+        .right{
+            float: right;
+            width: 45%;
+            background-color: lightgreen;
+            padding: 10px;
+        }
+
+        .clear{
+            clear: both;
+            background-color: lightyellow;
+            padding: 10px;
+            margin-top: 20px;
+        }
+
+        .inline{
+            display: inline;
+            background-color: cyan;
+        }
+
+        .block{
+            display: block;
+            background-color: lightcoral;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="fixed">Fixed Position</div>
+
+    <h1>Positioning and Layout Properties</h1>
+
+    <div class="sticky">Sticky Navigation Bar</div>
+
+    <div class="static">
+        Static Position
+    </div>
+
+    <div class="relative">
+        Relative Position
+    </div>
+
+    <div class="container">
+        Container
+        <div class="absolute">
+            Absolute Position
+        </div>
+    </div>
+
+    <div class="left">
+        Float Left
+    </div>
+
+    <div class="right">
+        Float Right
+    </div>
+
+    <div class="clear">
+        Clear Both
+    </div>
+
+    <p class="inline">Inline Element</p>
+    <span class="inline">Another Inline Element</span>
+
+    <div class="block">
+        Block Element
+    </div>
+
+</body>
+</html>
