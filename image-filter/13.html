@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Image Filter Properties</title>
+
+    <style>
+
+        img{
+            width: 200px;
+            height: 150px;
+            margin: 15px;
+        }
+
+        .blur{
+            filter: blur(5px);
+        }
+
+        .brightness{
+            filter: brightness(150%);
+        }
+
+        .contrast{
+            filter: contrast(200%);
+        }
+
+        .grayscale{
+            filter: grayscale(100%);
+        }
+
+        .hue{
+            filter: hue-rotate(90deg);
+        }
+
+        .invert{
+            filter: invert(100%);
+        }
+
+        .opacity{
+            filter: opacity(50%);
+        }
+
+        .saturate{
+            filter: saturate(200%);
+        }
+
+        .sepia{
+            filter: sepia(100%);
+        }
+
+        .shadow{
+            filter: drop-shadow(10px 10px 5px gray);
+        }
+
+    </style>
+
+</head>
+<body>
+    <h1 align="center">CSS Image Filter Properties</h1>
+
+
+    <img src="image.jpg" class="blur" alt="Blur">
+
+    <img src="image.jpg" class="brightness" alt="Brightness">
+
+    <img src="image.jpg" class="contrast" alt="Contrast">
+
+    <img src="image.jpg" class="grayscale" alt="Grayscale">
+
+
+    <img src="image.jpg" class="hue" alt="Hue Rotate">
+
+    <img src="image.jpg" class="invert" alt="Invert">
+
+    <img src="image.jpg" class="opacity" alt="Opacity">
+
+    <img src="image.jpg" class="saturate" alt="Saturate">
+
+
+    <img src="image.jpg" class="sepia" alt="Sepia">
+
+    <img src="image.jpg" class="shadow" alt="Shadow">
+</body>
+</html>
